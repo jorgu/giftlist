@@ -1,5 +1,5 @@
 const timestamp = 'uppdaterad: 29-nov 13:14'
-const önskelista = [    // .png i länktext hanteras av js-koden, skapar länk till mappen ""underlag"" och fil med samma namn"
+const önskelista = [
 {typ: 'Julklapp', mottagare: 'Alfred', paket: 'Pikachu gosedjur c:a 20-30cm', länktext: '', länk:''},
 {typ: 'Julklapp', mottagare: 'Alfred', paket: 'Eevee gosedjur 20cm (Booztlet, bild)', länktext: '', länk:''},
 {typ: 'Julklapp', mottagare: 'Alfred', paket: 'Kläder (vi köper som ni kan ge)', länktext: '', länk:''},
