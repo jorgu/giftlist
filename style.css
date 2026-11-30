@@ -34,6 +34,19 @@ footer { margin-top:34px; color:#888; font-size:.8rem; text-align:center; }
   .gift-row { row-gap:1px; }
 }
 
+.gift-row.is-bought {
+  color: #363535;
+  text-decoration: line-through;
+}
+
+.gift-row.is-bought .recipient,
+.gift-row.is-bought .gift,
+.gift-row.is-bought .store-cell,
+.gift-row.is-bought a {
+  color: inherit;
+  text-decoration: inherit;
+}
+
 .timestamp {
   margin: 5px 0 0;
   color: #999;

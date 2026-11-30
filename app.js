@@ -78,7 +78,8 @@ function render() {
     items.forEach(item => {
       const row = document.createElement('div');
       row.className = 'gift-row';
-      row.append(cell('recipient',item.mottagare), cell('gift',item.paket), storeCell(item));
+      row.classList.toggle('is-bought', Boolean(item.köpt));
+      row.append(cell('recipient', item.mottagare), cell('gift', item.paket), storeCell(item));
       block.append(row);
     });
     listContainer.append(block);
