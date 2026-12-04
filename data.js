@@ -1,4 +1,4 @@
-const timestamp = 'uppdaterad: 29-nov 13:36'
+const timestamp = 'uppdaterad: 04-dec 11:04'
 const önskelista = [    // .png i länktext hanteras av js-koden, skapar länk till mappen [underlag] och fil med samma namn
 {typ: 'Julklapp', mottagare: 'Alfred', paket: 'Pikachu gosedjur c:a 20-30cm', länktext: '', länk:'', köpt:false},
 {typ: 'Julklapp', mottagare: 'Alfred', paket: 'Eevee gosedjur 20cm (Booztlet, bild)', länktext: '', länk:'', köpt:false},
@@ -30,5 +30,6 @@ const önskelista = [    // .png i länktext hanteras av js-koden, skapar länk 
 {typ: 'Julklapp', mottagare: 'Theo', paket: 'Monster jam Marvel 5-pack (Lekia, bild)', länktext: '', länk:'', köpt:false},
 {typ: 'Julklapp', mottagare: 'Theo', paket: 'Acrylic marker set (specifik, bild)', länktext: '', länk:'', köpt:false},
 {typ: 'Julklapp', mottagare: 'Theo', paket: 'Discolampa (Lekia)', länktext: '', länk:'', köpt:false},
-{typ: 'Julklapp', mottagare: 'Theo', paket: 'Gosedjur Mufasa/Simba, fullvuxet lejon, c:a 20-30cm (exempel Boozt)', länktext: '', länk:'', köpt:false}
+{typ: 'Julklapp', mottagare: 'Theo', paket: 'Gosedjur Mufasa/Simba, fullvuxet lejon, c:a 20-30cm (exempel Boozt)', länktext: '', länk:'', köpt:false},
+{typ: 'Julklapp', mottagare: 'Theo/Alfred', paket: 'Böcker (vi tänkte föreslå när vi kikat igenom vad vi har)', länktext: '', länk:'', köpt:false}
 ]
