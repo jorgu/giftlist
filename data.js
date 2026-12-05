@@ -38,5 +38,5 @@ const önskelista = [    // .png i länktext hanteras av js-koden, skapar länk 
 {typ: 'Julklapp', mottagare: 'Theo', paket: 'Lego 3-in-1 set fordon', länktext: '', länk:'', köpt:false},
 {typ: 'Julklapp', mottagare: 'Theo/Alfred', paket: 'Böcker (vi tänkte föreslå när vi kikat igenom vad vi har)', länktext: '', länk:'', köpt:false},
 {typ: 'Julklapp', mottagare: 'Theo/Alfred', paket: 'Glitterlim', länktext: '', länk:'', köpt:false},
-{typ: 'Julklapp', mottagare: 'Theo/Alfred', paket: 'Akrylpennor ""glittriga""', länktext: '', länk:'', köpt:false}"
+{typ: 'Julklapp', mottagare: 'Theo/Alfred', paket: 'Akrylpennor "glittriga"', länktext: '', länk:'', köpt:false}"
 ]
