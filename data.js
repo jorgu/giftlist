@@ -1,8 +1,11 @@
-const timestamp = 'uppdaterad: 04-dec 11:04'
+const timestamp = 'uppdaterad: 05-dec 22:08'
 const önskelista = [    // .png i länktext hanteras av js-koden, skapar länk till mappen [underlag] och fil med samma namn
 {typ: 'Julklapp', mottagare: 'Alfred', paket: 'Pikachu gosedjur c:a 20-30cm', länktext: '', länk:'', köpt:false},
 {typ: 'Julklapp', mottagare: 'Alfred', paket: 'Eevee gosedjur 20cm (Booztlet, bild)', länktext: '', länk:'', köpt:false},
 {typ: 'Julklapp', mottagare: 'Alfred', paket: 'Kläder (vi köper som ni kan ge)', länktext: '', länk:'', köpt:false},
+{typ: 'Julklapp', mottagare: 'Alfred', paket: 'Dinosauriegänget och skattjakten', länktext: '', länk:'', köpt:false},
+{typ: 'Julklapp', mottagare: 'Alfred', paket: 'Dinosauriegänget och julklappen', länktext: '', länk:'', köpt:false},
+{typ: 'Julklapp', mottagare: 'Alfred', paket: 'Kläder strl 104 (om ni hittar något kul/extra fint, ej standardplagg)', länktext: '', länk:'', köpt:false},
 {typ: 'Julklapp', mottagare: 'Ann-Louise', paket: 'Malvas glutenfria bageri', länktext: '', länk:'', köpt:false},
 {typ: 'Julklapp', mottagare: 'Daniel', paket: 'Elektrisk rengöringsborste', länktext: 'Bosch univarsel brush', länk:'https://www.pricerunner.se/pl/628-3200251294/Staedutrustning-Rengoeringsmedel/Bosch-Universal-Brush-c-priser', köpt:false},
 {typ: 'Julklapp', mottagare: 'Daniel', paket: 'Mjölkskummare visp bodium shiuma', länktext: '', länk:'', köpt:false},
@@ -21,15 +24,19 @@ const önskelista = [    // .png i länktext hanteras av js-koden, skapar länk 
 {typ: 'Julklapp', mottagare: 'Kristoffer', paket: 'Star Wars Zero company (Xbox Series X)', länktext: '', länk:'', köpt:false},
 {typ: 'Julklapp', mottagare: 'Kristoffer', paket: 'Control Resonant (Xbox Series X)', länktext: '', länk:'', köpt:false},
 {typ: 'Julklapp', mottagare: 'Kristoffer', paket: 'Onimusha: Way of the Sword (Xbox Series X)', länktext: '', länk:'', köpt:false},
-{typ: 'Julklapp', mottagare: 'Kristoffer', paket: 'Weekendbag brun med namn ("K", "G", "K. Gustafsson")', länktext: 'rofa.se', länk:'https://www.rofa.se/sortiment/vaskor-accessoarer/vaskor/weekendbagmed-namn-brun-lounge/', köpt:false},
+{typ: 'Julklapp', mottagare: 'Kristoffer', paket: 'Weekendbag brun med namn ("K", "G", "K. Gustafsson")', länktext: 'rofa.se', länk:'https://www.rofa.se/sortiment/vaskor-accessoarer/vaskor/weekendbagmed-namn-brun-lounge/', köpt:false},"
 {typ: 'Julklapp', mottagare: 'Kristoffer/Emma', paket: 'Global knivset (G-95, GS-38, GS-109)', länktext: 'Global knivset', länk:'https://www.cervera.se/produkt/global-global-classic-knivset-3-delar-g-96-gs-38-gs-109?gad_source=1&gad_campaignid=23620082587&gbraid=0AAAAADuT8xpadgypf1yfq7NYH-q0n61LU&gclid=CjwKCAiAn4XYBhA-EiwA8176FR5ciOpZbdr5Edcq3oHJyufGK6T4UNg5hBy8gWGi2Vsew46TUmAx8RoCV_oQAvD_BwE', köpt:false},
 {typ: 'Julklapp', mottagare: 'Mamma/Pappa', paket: 'Hahn Pisa kryddställ för 18 burkar', länktext: 'Bagaren & Kocken', länk:'https://www.bagarenochkocken.se/p/hahn-pisa-kryddstaell-krom-foer-18-burkar_19692/', köpt:false},
-{typ: 'Julklapp', mottagare: 'Theo', paket: 'Lego (vi tänkte kika ut förslag)', länktext: '', länk:'', köpt:false},
-{typ: 'Julklapp', mottagare: 'Theo', paket: 'Skrivbord (håller på att kikar)', länktext: '', länk:'', köpt:false},
+{typ: 'Julklapp', mottagare: 'Theo', paket: 'Lego 3-in-1 set dinosaurier', länktext: '', länk:'', köpt:false},
+{typ: 'Julklapp', mottagare: 'Theo', paket: 'Skrivbord (leverans 5-6 v)', länktext: 'homeroom.se', länk:'https://www.homeroom.se/hanah-home/skrivbord-aviana/2079162-01', köpt:false},
 {typ: 'Julklapp', mottagare: 'Theo', paket: 'Kläder (vi köper som ni kan ge)', länktext: '', länk:'', köpt:false},
 {typ: 'Julklapp', mottagare: 'Theo', paket: 'Monster jam Marvel 5-pack (Lekia, bild)', länktext: '', länk:'', köpt:false},
 {typ: 'Julklapp', mottagare: 'Theo', paket: 'Acrylic marker set (specifik, bild)', länktext: '', länk:'', köpt:false},
 {typ: 'Julklapp', mottagare: 'Theo', paket: 'Discolampa (Lekia)', länktext: '', länk:'', köpt:false},
 {typ: 'Julklapp', mottagare: 'Theo', paket: 'Gosedjur Mufasa/Simba, fullvuxet lejon, c:a 20-30cm (exempel Boozt)', länktext: '', länk:'', köpt:false},
-{typ: 'Julklapp', mottagare: 'Theo/Alfred', paket: 'Böcker (vi tänkte föreslå när vi kikat igenom vad vi har)', länktext: '', länk:'', köpt:false}
+{typ: 'Julklapp', mottagare: 'Theo', paket: 'Pokémon pocket library (bok)', länktext: '', länk:'', köpt:false},
+{typ: 'Julklapp', mottagare: 'Theo', paket: 'Lego 3-in-1 set fordon', länktext: '', länk:'', köpt:false},
+{typ: 'Julklapp', mottagare: 'Theo/Alfred', paket: 'Böcker (vi tänkte föreslå när vi kikat igenom vad vi har)', länktext: '', länk:'', köpt:false},
+{typ: 'Julklapp', mottagare: 'Theo/Alfred', paket: 'Glitterlim', länktext: '', länk:'', köpt:false},
+"{typ: 'Julklapp', mottagare: 'Theo/Alfred', paket: 'Akrylpennor ""glittriga""', länktext: '', länk:'', köpt:false}"
 ]
