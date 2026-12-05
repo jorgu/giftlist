@@ -24,7 +24,7 @@ const önskelista = [    // .png i länktext hanteras av js-koden, skapar länk 
 {typ: 'Julklapp', mottagare: 'Kristoffer', paket: 'Star Wars Zero company (Xbox Series X)', länktext: '', länk:'', köpt:false},
 {typ: 'Julklapp', mottagare: 'Kristoffer', paket: 'Control Resonant (Xbox Series X)', länktext: '', länk:'', köpt:false},
 {typ: 'Julklapp', mottagare: 'Kristoffer', paket: 'Onimusha: Way of the Sword (Xbox Series X)', länktext: '', länk:'', köpt:false},
-{typ: 'Julklapp', mottagare: 'Kristoffer', paket: 'Weekendbag brun med namn (K, G, K. Gustafsson)', länktext: 'rofa.se', länk:'https://www.rofa.se/sortiment/vaskor-accessoarer/vaskor/weekendbagmed-namn-brun-lounge/', köpt:false},
+{typ: 'Julklapp', mottagare: 'Kristoffer', paket: 'Weekendbag brun med namn ("K", "G", "K. Gustafsson")', länktext: 'rofa.se', länk:'https://www.rofa.se/sortiment/vaskor-accessoarer/vaskor/weekendbagmed-namn-brun-lounge/', köpt:false},
 {typ: 'Julklapp', mottagare: 'Kristoffer/Emma', paket: 'Global knivset (G-95, GS-38, GS-109)', länktext: 'Global knivset', länk:'https://www.cervera.se/produkt/global-global-classic-knivset-3-delar-g-96-gs-38-gs-109?gad_source=1&gad_campaignid=23620082587&gbraid=0AAAAADuT8xpadgypf1yfq7NYH-q0n61LU&gclid=CjwKCAiAn4XYBhA-EiwA8176FR5ciOpZbdr5Edcq3oHJyufGK6T4UNg5hBy8gWGi2Vsew46TUmAx8RoCV_oQAvD_BwE', köpt:false},
 {typ: 'Julklapp', mottagare: 'Mamma/Pappa', paket: 'Hahn Pisa kryddställ för 18 burkar', länktext: 'Bagaren & Kocken', länk:'https://www.bagarenochkocken.se/p/hahn-pisa-kryddstaell-krom-foer-18-burkar_19692/', köpt:false},
 {typ: 'Julklapp', mottagare: 'Theo', paket: 'Lego 3-in-1 set dinosaurier', länktext: '', länk:'', köpt:false},
