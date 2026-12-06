@@ -1,11 +1,13 @@
-const timestamp = 'uppdaterad: 05-dec 22:10'
-const önskelista = [ // .png i länktext hanteras av js-koden, skapar länk till mappen [underlag] och fil med samma namn
+const timestamp = 'uppdaterad: 06-dec 18:27'
+const önskelista = [    // .png i länktext hanteras av js-koden, skapar länk till mappen [underlag] och fil med samma namn
 {typ: 'Julklapp', mottagare: 'Alfred', paket: 'Pikachu gosedjur c:a 20-30cm', länktext: '', länk:'', köpt:false},
 {typ: 'Julklapp', mottagare: 'Alfred', paket: 'Eevee gosedjur 20cm (Booztlet, bild)', länktext: '', länk:'', köpt:false},
 {typ: 'Julklapp', mottagare: 'Alfred', paket: 'Kläder (vi köper som ni kan ge)', länktext: '', länk:'', köpt:false},
 {typ: 'Julklapp', mottagare: 'Alfred', paket: 'Dinosauriegänget och skattjakten', länktext: '', länk:'', köpt:false},
 {typ: 'Julklapp', mottagare: 'Alfred', paket: 'Dinosauriegänget och julklappen', länktext: '', länk:'', köpt:false},
 {typ: 'Julklapp', mottagare: 'Alfred', paket: 'Kläder strl 104 (om ni hittar något kul/extra fint, ej standardplagg)', länktext: '', länk:'', köpt:false},
+{typ: 'Julklapp', mottagare: 'Alfred', paket: 'Nordli sängstomme med förvaring, antracit 90x200', länktext: 'ikea.se/nordli', länk:'https://www.ikea.com/se/sv/p/nordli-saengstomme-med-foervaring-antracit-80372789/', köpt:false},
+{typ: 'Julklapp', mottagare: 'Alfred', paket: 'Madrasskydd (till Nordli sängstomme)', länktext: 'ikea.se/madrassskydd', länk:'https://www.ikea.com/se/sv/p/grusnarv-vaetsketaett-madrasskydd-30522135/', köpt:false},
 {typ: 'Julklapp', mottagare: 'Ann-Louise', paket: 'Malvas glutenfria bageri', länktext: '', länk:'', köpt:false},
 {typ: 'Julklapp', mottagare: 'Daniel', paket: 'Elektrisk rengöringsborste', länktext: 'Bosch univarsel brush', länk:'https://www.pricerunner.se/pl/628-3200251294/Staedutrustning-Rengoeringsmedel/Bosch-Universal-Brush-c-priser', köpt:false},
 {typ: 'Julklapp', mottagare: 'Daniel', paket: 'Mjölkskummare visp bodium shiuma', länktext: '', länk:'', köpt:false},
