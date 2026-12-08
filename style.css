@@ -35,7 +35,7 @@ footer { margin-top:34px; color:#888; font-size:.8rem; text-align:center; }
 }
 
 .gift-row.is-bought {
-  /* color: #363535; */
+  color: #f5c3c3; 
   text-decoration: line-through;
 }
 
