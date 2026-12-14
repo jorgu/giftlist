@@ -58,7 +58,7 @@ function render() {
   const query = searchInput.value.trim().toLocaleLowerCase('sv');
   const filtered = önskelista.filter(item => {
     const info = getLink(item);
-    return [item.mottagare, item.paket, info.text, item.länk]
+    return [item.mottagare, item.paket, item.belopp, info.text, item.länk]
       .join(' ').toLocaleLowerCase('sv').includes(query);
   });
 
@@ -67,19 +67,31 @@ function render() {
     { type:'Julklapp', title:'Julklappslista', cls:'christmas' },
     { type:'Födelsedag', title:'Födelsedagslista', cls:'birthday' }
   ].forEach(section => {
-    const items = filtered.filter(item => item.typ === section.type);
+    const items = filtered.filter(
+      item => (item.typ || '').toLocaleLowerCase('sv') === section.type.toLocaleLowerCase('sv')
+    );
     if (!items.length) return;
     const block = document.createElement('section');
     block.className = `list-section ${section.cls}`;
     const heading = document.createElement('div');
     heading.className = 'table-heading';
-    heading.append(cell('recipient','Mottagare'), cell('gift',section.title), cell('store-heading','Butik/Länk'));
+    heading.append(
+      cell('recipient', 'Mottagare'),
+      cell('gift', section.title),
+      cell('amount-heading', 'Belopp'),
+      cell('store-heading', 'Butik/Länk')
+    );
     block.append(heading);
     items.forEach(item => {
       const row = document.createElement('div');
       row.className = 'gift-row';
       row.classList.toggle('is-bought', Boolean(item.köpt));
-      row.append(cell('recipient', item.mottagare), cell('gift', item.paket), storeCell(item));
+      row.append(
+        cell('recipient', item.mottagare),
+        cell('gift', item.paket),
+        cell('amount', item.belopp),
+        storeCell(item)
+      );
       block.append(row);
     });
     listContainer.append(block);
