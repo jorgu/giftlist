@@ -102,4 +102,18 @@ function render() {
 const recipients = new Set(önskelista.map(x => (x.mottagare || '').trim()).filter(Boolean));
 searchToolbar.hidden = recipients.size <= 1;
 searchInput.addEventListener('input', render);
+
+function updateFavicon(date = new Date()) {
+  const faviconEl = document.querySelector('#favicon');
+  if (!faviconEl) return;
+
+  const month = date.getMonth() + 1; // 1–12
+  const isChristmasSeason = month === 11 || month === 12 || month === 1; // November, December, January
+
+  faviconEl.type = 'image/svg+xml';
+  faviconEl.href = isChristmasSeason ? './favicon-jul.svg' : './favicon-fodelsedag.svg';
+}
+
+updateFavicon();
+
 render();
