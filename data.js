@@ -17,7 +17,7 @@ const önskelista = [    // .png i länktext hanteras av js-koden, skapar länk 
 {typ: 'julklapp', mottagare: 'Emma', paket: 'Lillsport Celsius, Storlek 6, färg vita eller svarta', belopp: '', länktext: 'Lill-sport - skidvantar', länk:'https://www.intersport.se/products/lillsport-celsius-race-skidhandskar/white-145247102', köpt:false},
 {typ: 'julklapp', mottagare: 'Jörgen', paket: 'OXC Sadelväska Aqua Evo Adventure 10L, svart', belopp: ' 900 kr', länktext: 'Racerdepån alt nätet.png', länk:'', köpt:false},
 {typ: 'julklapp', mottagare: 'Jörgen', paket: ' Armband Garmin forerunner 55 vit silikon 20mm (Art#:010-11251-1P)', belopp: ' 350 kr', länktext: 'garmin.com', länk:'https://www.garmin.com/sv-SE/p/552881/', köpt:false},
-{typ: 'julklapp', mottagare: 'Jörgen', paket: 'Löparbyxor Hummel (HMLLEAD 2.0 Training pants)', belopp: ' 529 kr', länktext: 'Team Sportia Skövde', länk:'', köpt:false},
+{typ: 'julklapp', mottagare: 'Jörgen', paket: 'Löparbyxor Hummel stl L (HMLLEAD 2.0 Training pants)', belopp: ' 529 kr', länktext: 'Team Sportia Skövde', länk:'', köpt:false},
 {typ: 'julklapp', mottagare: 'Kristoffer', paket: 'Marker plus tips 9-pack', belopp: '', länktext: 'remarkable.com', länk:'https://remarkable.com/products/remarkable-2/marker-tips?selected=RM410', köpt:false},
 {typ: 'julklapp', mottagare: 'Kristoffer', paket: 'Presentkort Dressman', belopp: '', länktext: '', länk:'', köpt:false},
 {typ: 'julklapp', mottagare: 'Kristoffer', paket: 'Arsenaltröja årets hemmaställ L (Gabriel)', belopp: '', länktext: '', länk:'', köpt:false},
