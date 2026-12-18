@@ -1,5 +1,5 @@
-const timestamp = 'uppdaterad: 15-dec 07:51'
-const önskelista = [    // .png i länktext hanteras av js-koden, skapar länk till mappen [underlag] och fil med samma namn
+const timestamp = 'uppdaterad: 18-dec 22:08'
+const önskelista = [ // .png i länktext hanteras av js-koden, skapar länk till mappen [underlag] och fil med samma namn
 {typ: 'julklapp', mottagare: 'Alfred', paket: 'Dinosauriegänget och skattjakten', belopp: ' 117 kr', länktext: '', länk:'', köpt:true},
 {typ: 'julklapp', mottagare: 'Alfred', paket: 'Dinosauriegänget och julklappen', belopp: ' 159 kr', länktext: '', länk:'', köpt:true},
 {typ: 'julklapp', mottagare: 'Alfred', paket: 'Kläder strl 104 (om ni hittar något kul/extra fint, ej standardplagg)', belopp: '', länktext: '', länk:'', köpt:false},
@@ -16,10 +16,11 @@ const önskelista = [    // .png i länktext hanteras av js-koden, skapar länk 
 {typ: 'julklapp', mottagare: 'Emma', paket: 'Filt beige', belopp: '', länktext: 'Ellos.filt', länk:'https://www.ellos.se/km-home/plad-soho/2366551-01', köpt:false},
 {typ: 'julklapp', mottagare: 'Emma', paket: 'Byxor, bruna, strl S', belopp: '', länktext: 'vila.com', länk:'https://www.vila.com/sv-se/viellie-hoeg-midja-raka-byxor-14115124_CoffeeBean.html', köpt:false},
 {typ: 'julklapp', mottagare: 'Emma', paket: 'Lillsport Celsius, Storlek 6, färg vita eller svarta', belopp: '', länktext: 'Lill-sport - skidvantar', länk:'https://www.intersport.se/products/lillsport-celsius-race-skidhandskar/white-145247102', köpt:false},
-{typ: 'julklapp', mottagare: 'Emma', paket: 'Skor, svarta, strl 38', belopp: '', länktext: 'boozt.com', länk:'https://www.boozt.com/se/sv/tamaris/women-boots_32684399/228291749', köpt:false},
+{typ: 'julklapp', mottagare: 'Emma', paket: 'Skor, svarta, strl 38', belopp: '', länktext: 'boozt.com', länk:'', köpt:false},
 {typ: 'julklapp', mottagare: 'Jörgen', paket: 'OXC Sadelväska Aqua Evo Adventure 10L, svart', belopp: ' 900 kr', länktext: 'Racerdepån alt nätet.png', länk:'', köpt:false},
 {typ: 'julklapp', mottagare: 'Jörgen', paket: ' Armband Garmin forerunner 55 vit silikon 20mm (Art#:010-11251-1P)', belopp: ' 350 kr', länktext: 'garmin.com', länk:'https://www.garmin.com/sv-SE/p/552881/', köpt:false},
 {typ: 'julklapp', mottagare: 'Jörgen', paket: 'Löparbyxor Hummel stl L (HMLLEAD 2.0 Training pants)', belopp: ' 529 kr', länktext: 'Team Sportia Skövde', länk:'', köpt:false},
+{typ: 'julklapp', mottagare: 'Jörgen', paket: 'Rom - Zacapa', belopp: '', länktext: '', länk:'', köpt:false},
 {typ: 'julklapp', mottagare: 'Kristoffer', paket: 'Marker plus tips 9-pack', belopp: '', länktext: 'remarkable.com', länk:'https://remarkable.com/products/remarkable-2/marker-tips?selected=RM410', köpt:false},
 {typ: 'julklapp', mottagare: 'Kristoffer', paket: 'Presentkort Dressman', belopp: '', länktext: '', länk:'', köpt:false},
 {typ: 'julklapp', mottagare: 'Kristoffer', paket: 'Arsenaltröja årets hemmaställ L (Gabriel)', belopp: '', länktext: '', länk:'', köpt:false},
