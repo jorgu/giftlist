@@ -1,4 +1,4 @@
-const timestamp = 'uppdaterad: 18-dec 22:08'
+const timestamp = 'uppdaterad: 19-dec 11:18'
 const önskelista = [ // .png i länktext hanteras av js-koden, skapar länk till mappen [underlag] och fil med samma namn
 {typ: 'julklapp', mottagare: 'Alfred', paket: 'Dinosauriegänget och skattjakten', belopp: ' 117 kr', länktext: '', länk:'', köpt:true},
 {typ: 'julklapp', mottagare: 'Alfred', paket: 'Dinosauriegänget och julklappen', belopp: ' 159 kr', länktext: '', länk:'', köpt:true},
@@ -9,6 +9,7 @@ const önskelista = [ // .png i länktext hanteras av js-koden, skapar länk til
 {typ: 'julklapp', mottagare: 'Alfred', paket: 'Pokemonpyjamas', belopp: ' 207 kr', länktext: '', länk:'', köpt:true},
 {typ: 'julklapp', mottagare: 'Alfred', paket: 'Dinosauriepyjamas', belopp: ' 171 kr', länktext: '', länk:'', köpt:true},
 {typ: 'julklapp', mottagare: 'Ann-Louise', paket: 'Malvas glutenfria bageri bok', belopp: '', länktext: '', länk:'', köpt:false},
+{typ: 'julklapp', mottagare: 'Ann-Louise', paket: 'Fotvård', belopp: '', länktext: '', länk:'', köpt:false},
 {typ: 'julklapp', mottagare: 'Daniel', paket: 'Elektrisk rengöringsborste', belopp: '', länktext: 'Bosch univarsel brush', länk:'https://www.pricerunner.se/pl/628-3200251294/Staedutrustning-Rengoeringsmedel/Bosch-Universal-Brush-c-priser', köpt:false},
 {typ: 'julklapp', mottagare: 'Daniel', paket: 'Mjölkskummare visp bodium shiuma', belopp: '', länktext: '', länk:'', köpt:false},
 {typ: 'julklapp', mottagare: 'Daniel', paket: 'Rosttfria skålar (1 större och 1 mindre) som ett par, blanda sallad, marinad, bröddeg etc', belopp: '', länktext: '', länk:'', köpt:false},
