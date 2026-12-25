@@ -187,6 +187,11 @@ footer {
   text-align: center;
 }
 
+#lists.hide-amounts .table-heading,
+#lists.hide-amounts .gift-row {
+  grid-template-columns: minmax(120px, 20%) minmax(0, 1fr) minmax(145px, 23%);
+}
+
 @media (max-width: 620px) {
   body {
     padding: 20px 10px 36px;

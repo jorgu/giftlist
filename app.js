@@ -1,3 +1,4 @@
+const showAmounts = false // ändra till false för att dölja pris/belopp
 const listContainer = document.querySelector('#lists');
 const searchInput = document.querySelector('#search');
 const searchToolbar = document.querySelector('#search-toolbar');
@@ -63,6 +64,7 @@ function render() {
   });
 
   listContainer.replaceChildren();
+  listContainer.classList.toggle('hide-amounts', !showAmounts);
   [
     { type:'Julklapp', title:'Julklappslista', cls:'christmas' },
     { type:'Födelsedag', title:'Födelsedagslista', cls:'birthday' }
@@ -78,7 +80,9 @@ function render() {
     heading.append(
       cell('recipient', 'Mottagare'),
       cell('gift', section.title),
-      cell('amount-heading', 'Belopp'),
+    );
+    if (showAmounts) heading.append(cell('amount-heading', 'Belopp'));
+    heading.append(
       cell('store-heading', 'Butik/Länk')
     );
     block.append(heading);
@@ -88,10 +92,11 @@ function render() {
       row.classList.toggle('is-bought', Boolean(item.köpt));
       row.append(
         cell('recipient', item.mottagare),
-        cell('gift', item.paket),
-        cell('amount', item.belopp),
-        storeCell(item)
-      );
+        cell('gift', item.paket));
+      if (showAmounts) {
+        row.append(cell('amount', item.belopp));
+      }
+      row.append(storeCell(item));
       block.append(row);
     });
     listContainer.append(block);
