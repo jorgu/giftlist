@@ -6,7 +6,7 @@ const emptyState = document.querySelector('#empty-state');
 
 const currentYear = new Date().getFullYear();
 document.querySelector('#year-heading').textContent = currentYear;
-document.querySelector('#footer-year').textContent = currentYear;
+//document.querySelector('#footer-year').textContent = currentYear;
 document.title = `Presentlista ${currentYear}`;
 
 const imageExtensions = /\.(jpe?g|png|gif|webp|avif|bmp|svg|tiff?)$/i;
@@ -116,7 +116,7 @@ function updateFavicon(date = new Date()) {
   const isChristmasSeason = month === 11 || month === 12 || month === 1; // November, December, January
 
   faviconEl.type = 'image/svg+xml';
-  faviconEl.href = isChristmasSeason ? './favicon-jul.svg' : './favicon-fodelsedag.svg';
+  faviconEl.href = isChristmasSeason ? './images/favicon-jul_B.svg' : './images/favicon-fodelsedag_B.svg';
 }
 
 updateFavicon();
